@@ -9,14 +9,18 @@ A responsive **React NavBar** component built with **Tailwind CSS**, **Lucide ic
 
 **Large Screen**  
 
-<img width="1440" height="245" alt="LargeScreenNav" src="https://github.com/user-attachments/assets/d4aecf84-7357-4d11-816e-0a99a9e38fae" />
+<img width="1440" height="221" alt="Screenshot 2026-02-07 at 23 13 15" src="https://github.com/user-attachments/assets/9d78603a-cc0e-4b7e-b2fc-f2015d43a859" />
 
 
 
 **Small Screen**  
 
-<img width="719" height="102" alt="SmallScreenNav" src="https://github.com/user-attachments/assets/f30b372e-1c37-4cb9-bfc3-ff1e52294307" />
 
+<img width="918" height="155" alt="Screenshot 2026-02-07 at 23 14 00" src="https://github.com/user-attachments/assets/d23c8c87-0891-4294-8464-92ea6243b074" />
+
+**Burger Menu**  
+
+<img width="916" height="749" alt="Screenshot 2026-02-07 at 23 12 34" src="https://github.com/user-attachments/assets/0f2ff374-6f4b-4033-bd1b-feac34f4f24b" />
 
 
 ----------
@@ -28,23 +32,34 @@ A responsive **React NavBar** component built with **Tailwind CSS**, **Lucide ic
     
     -   Top bar with quick links on large screens (`lg:` breakpoint).
         
-    -   Main navigation bar with logo, links, and action buttons.
+    -   Main nav bar with logo, links, and action icons.
+        
+    -   Mobile-friendly **burger menu** for small screens with additional navigation items and CTAs.
         
 -   **Icons**  
-    Uses [Lucide React](https://lucide.dev/) for heart, search, user, shopping bag, and menu icons.
+    Uses [Lucide React](https://lucide.dev/) for heart, shopping bag, user, menu, and other utility icons.
     
 -   **Search Component**
     
-    -   Animated search icon for small screens.
+    -   Integrated animated search icon/input (`SearchWithButtonExample`).
         
-    -   Large-screen search input button with hover effects.
+    -   Works for both mobile and desktop screens.
         
     -   Placeholder logic for overlay implementation using Framer Motion.
         
--   **Tailwind Styling**  
-    Fully styled with Tailwind for rapid customization and theming.
+-   **Burger Menu**
     
-
+    -   Slide-in menu on mobile using [react-burger-menu](https://github.com/negomi/react-burger-menu).
+        
+    -   Automatically closes when clicking outside.
+        
+    -   Includes extra items: Help, Orders, Bag, and Find a Store.
+        
+    -   CTA buttons: Join Us, Sign In.
+        
+-   **Tailwind Styling**  
+    Fully styled with Tailwind for easy customization and theming.
+    
 ----------
 
 ## Installation
@@ -59,77 +74,6 @@ Make sure Tailwind CSS is configured in your project.
 
 ----------
 
-## Usage
-
-### NavBar Component
-```bash
-import  NavBar  from  './NavBar'; export  default  function  App() { return ( <div> <NavBar /> <main> <h1>Welcome to My App</h1> </main> </div>
-  );
-}
-```
-
-----------
-
-### Animated Search Component
-
-The search input is already integrated inside the `NavBar` via `SearchWithButtonExample`. You can also use it standalone if needed:
-
-```bash
-import  AnimatedSearch  from  './ui/Search'; export  default  function  Header() { return ( <header> <AnimatedSearch /> </header>
-  );
-}
-```
-
-----------
-
-## Props & Customization
-
-### Nav Links
-
-Edit `navLinks` and `topLinks` arrays in `NavBar.tsx` to customize the links:
-
-```bash
-const navLinks = [
-  { label: "New", href: "/" },
-  { label: "Mens", href: "/about" },
-  { label: "Womens", href: "/services" },
-  { label: "Kids", href: "/contact" },
-  { label: "Sport", href: "/contact" },
-]; const topLinks = [
-  { label: "Find a Store", href: "/help" },
-  { label: "Help", href: "/track" },
-  { label: "Join Us", href: "/contact" },
-  { label: "Sign In", href: "/contact" },
-];
-
-```
-
-### Tailwind Customization
-
-You can adjust:
-
--   Colors (`bg-orange-600`, `bg-gray-300`, etc.)
-    
--   Hover effects (`hover:text-gray-400`)
-    
--   Heights, widths, padding, and responsive breakpoints
-    
-
-----------
-
-
-## Future Improvements
-
--   Implement **overlay search** with Framer Motion.
-    
--   Add **mobile menu drawer** for small screens.
-    
--   Integrate **user authentication** and **cart logic**.
-    
--   Support dark mode and theme switching.
-    
-
-----------
 
 ## License
 
